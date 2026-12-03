@@ -149,17 +149,18 @@ main {
 }
 
 .home-stage {
-  height: 100vh;
-  height: 100dvh;
+  min-height: 100vh;
+  min-height: 100dvh;
   max-width: 1450px;
   margin: auto;
-  padding: 105px 7% 20px;
+  padding: 110px 7% 25px;
 
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: minmax(0, 1fr) auto auto;
-  gap: 15px 5vw;
-  overflow: hidden;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 20px 5vw;
+
+  align-items: center;
 }
 
 /* INTRODUCTION */
@@ -805,6 +806,90 @@ body:not(.home-page) .nav-links a {
   }
 }
 
+/* HOMEPAGE RESPONSIVE FIX */
+@media (max-width: 760px) {
+  .home-page {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .home-page .site-nav {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px 6%;
+  }
+
+  .home-page .nav-links {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+
+  .home-stage {
+    height: auto;
+    min-height: calc(100vh - 65px);
+    min-height: calc(100dvh - 65px);
+    padding: 45px 7% 25px;
+
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 35px;
+
+    overflow: visible;
+  }
+
+  .home-intro {
+    align-self: auto;
+  }
+
+  .home-intro h1 {
+    font-size: clamp(3rem, 12vw, 4.5rem);
+  }
+
+  .home-description {
+    font-size: 0.9rem;
+  }
+
+  .home-visual {
+    min-height: 340px;
+    width: 100%;
+  }
+
+  .visual-portrait {
+    width: min(65%, 250px);
+  }
+
+  .visual-sun {
+    width: 220px;
+  }
+
+  .note-top {
+    left: 0;
+  }
+
+  .note-bottom {
+    right: 0;
+  }
+
+  .visual-caption {
+    bottom: 0;
+    text-align: center;
+    width: 100%;
+  }
+
+  .home-bottomline {
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.5rem;
+    text-align: center;
+  }
+}
+
 /* PERSONAL VALUES RIGHT COLUMN */
 
 .personal-values .values-grid {
@@ -905,23 +990,6 @@ body:not(.home-page) .nav-links a {
   .nav-links {
     gap: 16px;
     flex-wrap: wrap;
-  }
-
-  .hero {
-    grid-template-columns: 1fr;
-    padding: 65px 7%;
-    gap: 38px;
-  }
-
-  .hero:before {
-    width: 300px;
-    height: 300px;
-    right: -130px;
-  }
-
-  .portrait {
-    min-height: 300px;
-    max-width: 310px;
   }
 
   .section {

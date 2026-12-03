@@ -566,11 +566,8 @@ body:not(.home-page) .nav-links a {
 }
 
 .values-heading {
-  margin: 0 0 28px;
-}
-
-.values-heading {
-  margin-bottom: 1px;
+  margin: 0 0 5px;
+  padding: 0;
 }
 
 .values-heading span {
@@ -667,31 +664,144 @@ body:not(.home-page) .nav-links a {
   padding-left: 17px;
 }
 
-/* MOBILE */
+/* RESPONSIVE DESIGN FOR MOBILE */
 
 @media (max-width: 760px) {
+
+  /* NAVIGATION */
+  body:not(.home-page) .site-nav {
+    height: auto;
+    min-height: 65px;
+    padding: 14px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  body:not(.home-page) .nav-links {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+
+  body:not(.home-page) .nav-links a {
+    font-size: 0.82rem;
+  }
+
+  /* SECTION SPACING */
+  .section {
+    padding: 45px 6%;
+  }
+
+  .page-main {
+    padding-top: 30px;
+  }
+
+  /* ABOUT GRID */
   .about-grid {
+    display: grid;
     grid-template-columns: 1fr;
     gap: 25px;
   }
 
   .about-title,
+  .values-heading,
   .about-copy,
   .facts,
   .personal-values {
     grid-column: 1;
     grid-row: auto;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* HEADINGS */
+  .about-title h2 {
+    font-size: clamp(2.3rem, 10vw, 3.2rem);
+    margin-bottom: 0;
+  }
+
+  .values-heading {
+    margin: 0 0 5px;
+  }
+
+  .values-heading h3 {
+    font-size: 1.9rem;
+  }
+
+  /* INTRODUCTION */
+  .about-copy {
+    font-size: 0.92rem;
+    line-height: 1.8;
+  }
+
+  /* PERSONAL FACTS */
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .fact {
+    min-height: 100px;
+    padding: 15px;
+  }
+
+  .fact p {
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+  }
+
+  /* VALUE CARDS */
+  .personal-values {
+    margin: 0;
+    padding: 0;
+  }
+
+  .personal-values .values-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .personal-values .value-card {
+    min-height: auto;
+    padding: 22px 18px;
+  }
+
+  /* FOOTER */
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 6%;
+    gap: 12px;
+  }
+
+  /* EDUCATION */
+  .edu-card {
+    grid-template-columns: 65px 1fr;
+    gap: 15px;
   }
 }
 
-.value-card {
-  min-height: 200px;
-  padding: 20px 16px;
-}
+/* EXTRA SMALL PHONES */
+@media (max-width: 380px) {
 
-@media (max-width: 480px) {
-  .values-grid {
+  .facts {
     grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .nav-links {
+    gap: 10px 14px;
+  }
+
+  .fact {
+    min-height: auto;
   }
 }
 

@@ -33,9 +33,9 @@ body {
   margin: 0;
   background: linear-gradient(
     135deg,
-    #a989cf 0%,
+    #e91ebd 0%,
     #eee7f7 50%,
-    #da946c 100%
+    #d491be 100%
   ) !important;
   background-attachment: fixed;
   color: var(--ink);
@@ -64,9 +64,9 @@ main {
   padding: 18px 7%;
   background: linear-gradient(
     135deg,
-    #a989cf 0%,
-    #eee7f7 70%,
-    #da946c 100%
+    #e91ebd 0%,
+    #eee7f7 50%,
+    #d491be 100%
   ) !important;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -77,9 +77,9 @@ main {
 .about-page .site-nav {
   background: linear-gradient(
     135deg,
-    #a989cf 0%,
-    #eee7f7 70%,
-    #da946c 100%
+    #e91ebd 0%,
+    #eee7f7 50%,
+    #d491be 100%
   ) !important;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -805,7 +805,7 @@ body:not(.home-page) .nav-links a {
 
   /* EDUCATION */
   .edu-card {
-    grid-template-columns: 65px 1fr;
+    grid-template-columns: 100px 1fr;
     gap: 15px;
   }
 }

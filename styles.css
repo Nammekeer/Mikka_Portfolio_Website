@@ -1236,7 +1236,77 @@ body:not(.home-page) .nav-links a {
   width: 34px;
   height: 34px;
 }
+/* EDUCATION PAGE — SCROLLING AND FOOTER FIX */
 
+html {
+  scroll-behavior: smooth;
+}
+
+body.education-page {
+  height: auto !important;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.education-page main {
+  flex: 1 0 auto;
+  width: 100%;
+  height: auto !important;
+  min-height: 0;
+  overflow: visible !important;
+}
+
+.education-page .page-main {
+  width: 100%;
+  height: auto !important;
+  min-height: 0;
+  padding-top: 45px;
+  padding-bottom: 60px;
+  overflow: visible !important;
+}
+
+.education-page .edu-card {
+  width: 100%;
+  position: relative;
+}
+
+.education-page .site-footer {
+  position: relative;
+  flex-shrink: 0;
+  width: 100%;
+  margin-top: auto;
+}
+
+@media (max-width: 760px) {
+  .education-page .page-main {
+    padding: 40px 6% 45px;
+  }
+
+  .education-page .edu-card {
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: 15px;
+    padding: 22px 0;
+  }
+
+  .education-page .edu-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .education-page .edu-card p {
+    overflow-wrap: anywhere;
+  }
+
+  .education-page .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
 /* FOOTER */
 .more-page .site-footer {
   flex: 0 0 auto;
